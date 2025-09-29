@@ -1,0 +1,21 @@
+python-dotenv==1.0.0
+httpx==0.28.1
+numpy>=1.24.0
+
+# Modelos de Hugging Face
+transformers>=4.35.0
+torch>=2.0.0
+
+# Procesamiento de imágenes
+pillow>=10.0.0
+
+# Framework web para el webhook
+fastapi[standard]==0.117.0
+uvicorn==0.37.0
+
+# Cliente Redis para sesiones
+redis[hiredis]
+
+# Utilidades para despliegue en App Service
+gunicorn>=21.2.0
+python-multipart>=0.0.7
