@@ -2,7 +2,7 @@ import io
 import numpy as np
 from fastapi import UploadFile, HTTPException
 from PIL import Image
-from model.flood_ml_model import classify_image_array
+from app.model.flood_ml_model import classify_image_array
 
 async def classify_from_upload(file: UploadFile):
     content = await file.read()

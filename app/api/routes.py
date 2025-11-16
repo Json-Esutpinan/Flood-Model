@@ -1,7 +1,7 @@
 from fastapi import APIRouter, UploadFile, File
-from controller.flood_ml_controller import classify_from_upload
+from app.controller.flood_ml_controller import classify_from_upload
 
-router = APIRouter(prefix="/model", tags=["inference"])
+router = APIRouter(prefix="/api")
 
 @router.post("/classify-image")
 async def classify_image(image: UploadFile = File(...)):

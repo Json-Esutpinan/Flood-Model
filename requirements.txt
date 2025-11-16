@@ -5,6 +5,10 @@ numpy>=1.24.0
 # Modelos de Hugging Face
 transformers>=4.35.0
 torch>=2.0.0
+torchvision
+onnx
+onnxruntime
+onnxconverter-common
 
 # Procesamiento de imágenes
 pillow>=10.0.0
